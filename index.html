@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diagnostisch Systeem (Ex-)Rokers 1.2</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Diagnostisch Systeem (Ex-)Rokers 1.2</h1>
+      <p class="sub">Interactieve vragenlijst zonder login</p>
+
+      <form id="diagnose-form">
+        <section class="card">
+          <h2>Algemeen</h2>
+          <label>
+            Naam
+            <input type="text" id="naam" required />
+          </label>
+          <label>
+            Geslacht
+            <select id="geslacht" required>
+              <option value="">Kies...</option>
+              <option value="1">Vrouw</option>
+              <option value="2">Man</option>
+            </select>
+          </label>
+          <label>
+            Rookt u?
+            <select id="rooktu" required>
+              <option value="">Kies...</option>
+              <option value="1">Ja</option>
+              <option value="2">Nee, ik ben gestopt</option>
+            </select>
+          </label>
+        </section>
+
+        <section id="roker-section" class="card hidden">
+          <h2>Roker</h2>
+          <label>Wat rookt u meestal?
+            <select id="rookwaar">
+              <option value="">Kies...</option>
+              <option value="1">Filtersigaretten</option>
+              <option value="2">Sigaretten zonder filter</option>
+              <option value="3">Shag</option>
+            </select>
+          </label>
+          <label>Hoeveel per dag?
+            <input type="number" id="hoeveel" min="0" />
+          </label>
+          <label>V2b Wakker
+            <select id="wakker">
+              <option value="">Kies...</option>
+              <option value="3">Binnen 5 minuten</option>
+              <option value="2">Binnen 30 minuten (niet binnen 5)</option>
+              <option value="1">Binnen 60 minuten (niet binnen 30)</option>
+              <option value="0">Later dan 60 minuten</option>
+            </select>
+          </label>
+          <label>V2c Opgeven
+            <select id="opgeven">
+              <option value="">Kies...</option>
+              <option value="1">De eerste van de dag</option>
+              <option value="0">Een andere</option>
+            </select>
+          </label>
+          <label>V2d Ziek
+            <select id="ziek">
+              <option value="">Kies...</option>
+              <option value="1">Ja</option>
+              <option value="0">Nee</option>
+            </select>
+          </label>
+          <label>V2e Intensiever
+            <select id="intensiever">
+              <option value="">Kies...</option>
+              <option value="1">Ja</option>
+              <option value="0">Nee</option>
+            </select>
+          </label>
+          <label>V2f Openbaar
+            <select id="openbaar">
+              <option value="">Kies...</option>
+              <option value="1">Ja</option>
+              <option value="0">Nee</option>
+            </select>
+          </label>
+          <label>V4 Plannen
+            <select id="plannen">
+              <option value="">Kies...</option>
+              <option value="5">Binnen 1 maand stoppen</option>
+              <option value="4">Binnen 6 maanden stoppen</option>
+              <option value="3">Ooit stoppen, niet binnen 6 maanden</option>
+              <option value="2">Blijven roken, wel lichter/minder</option>
+              <option value="1">Blijven roken, niet lichter/minder</option>
+            </select>
+          </label>
+          <div id="rokers-questions"></div>
+        </section>
+
+        <section id="exroker-section" class="card hidden">
+          <h2>Ex-roker</h2>
+          <label>V41 Motivatie
+            <select id="v41">
+              <option value="">Kies...</option>
+              <option value="1">Heel erg / goed gemotiveerd</option>
+              <option value="2">Redelijk gemotiveerd</option>
+              <option value="3">Een beetje gemotiveerd</option>
+              <option value="4">Helemaal niet gemotiveerd</option>
+            </select>
+          </label>
+          <label>V42 Abstinentietijd (vrije tekst)
+            <input type="text" id="absttijd" placeholder="bijv. 6 maanden" />
+          </label>
+          <div id="exrokers-questions"></div>
+        </section>
+
+        <button type="submit">Bereken diagnose</button>
+      </form>
+
+      <section id="result" class="card hidden">
+        <h2>Resultaat</h2>
+        <div id="result-content"></div>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

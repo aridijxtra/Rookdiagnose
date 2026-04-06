@@ -1,0 +1,86 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1b1f2a;
+}
+
+.container {
+  max-width: 980px;
+  margin: 24px auto;
+  padding: 0 16px 24px;
+}
+
+h1 {
+  margin-bottom: 4px;
+}
+
+.sub {
+  margin-top: 0;
+  color: #56607a;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #dce2ef;
+  border-radius: 12px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+input,
+select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 10px;
+  border: 1px solid #cfd7e7;
+  border-radius: 8px;
+}
+
+button {
+  border: none;
+  background: #2459ff;
+  color: #fff;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1b47cc;
+}
+
+.hidden {
+  display: none;
+}
+
+.meter {
+  margin: 8px 0 14px;
+}
+
+.meter-bar {
+  height: 12px;
+  background: #e9edf7;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.meter-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #2ea043, #f0ad4e, #d73a49);
+}
+
+.result-block {
+  margin: 10px 0;
+}
